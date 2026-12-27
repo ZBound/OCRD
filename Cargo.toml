@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/core", "crates/store", "crates/script", "crates/ocr", "crates/win", "crates/windows", "apps/daemon", "apps/ui", "apps/ocr"]
 
 [workspace.package]
-version = "0.5.2"
+version = "0.5.3"
 edition = "2024"
 license = "GPL-3.0-only"
 

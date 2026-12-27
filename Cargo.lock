@@ -290,7 +290,7 @@ dependencies = [
 
 [[package]]
 name = "ocrd"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "embed-resource",
  "ocrd-core",
@@ -300,7 +300,7 @@ dependencies = [
 
 [[package]]
 name = "ocrd-core"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "hmac",
  "md-5",
@@ -313,7 +313,7 @@ dependencies = [
 
 [[package]]
 name = "ocrd-engine"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "ocrd-core",
  "rayon",
@@ -323,7 +323,7 @@ dependencies = [
 
 [[package]]
 name = "ocrd-ocr"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "embed-resource",
  "ocrd-core",
@@ -334,7 +334,7 @@ dependencies = [
 
 [[package]]
 name = "ocrd-script"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "ocrd-core",
  "ocrd-store",
@@ -344,14 +344,14 @@ dependencies = [
 
 [[package]]
 name = "ocrd-store"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "serde_json",
 ]
 
 [[package]]
 name = "ocrd-ui"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "embed-resource",
  "ocrd-core",
@@ -366,7 +366,7 @@ dependencies = [
 
 [[package]]
 name = "ocrd-win"
-version = "0.5.2"
+version = "0.5.3"
 dependencies = [
  "ocrd-core",
  "windows",
